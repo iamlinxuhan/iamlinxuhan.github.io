@@ -794,12 +794,11 @@ html:not(.js) .skill-fill {
   letter-spacing: 0.02em;
 }
 .project h3 a {
-  display: inline-flex;
-  align-items: baseline;
-  gap: 0.5rem;
+  display: inline;
   text-decoration: none;
   transition: color 0.25s ease;
 }
+.project h3 a .arrow { margin-left: 0.5rem; }
 .project h3 a:hover { color: var(--accent); }
 .arrow {
   display: inline-block;
