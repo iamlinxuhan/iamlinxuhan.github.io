@@ -1,4 +1,4 @@
-# 下载加速 Worker 与 work 跳转部署指南
+# 下载加速 Worker 部署指南
 
 项目子页面里的下载按钮指向新域名：
 
@@ -71,34 +71,8 @@ Route `dl.linxuhan.top/*`）。
 > 不要在 `dl.linxuhan.com` 还没绑定时先部署新代码，否则旧地址会被 301 到一个还不存在
 > 的新域名，下载会临时 404。
 
-## 三、新建 work 跳转 Worker `linxuhan-work`
 
-旧 `work.linxuhan.top` 只是一个指向主站的别名。旧域名不续费，用新域名承接同样的行为。
-
-1. **Workers & Pages → Create Worker**，名称填 `linxuhan-work`，Deploy。
-2. **Edit code**，粘贴本目录 [`work-redirect.js`](work-redirect.js) 的全部内容，Deploy。
-3. Worker 的 **Settings → Domains & Routes → Add → Custom Domain**，填
-   `work.linxuhan.com`，确认。Cloudflare 会自动建 DNS 记录并签发证书。
-4. 验证：
-
-```bash
-curl -sI https://work.linxuhan.com/ | grep -iE '^HTTP|^location'
-# 期望 301，location: https://www.linxuhan.com/
-
-curl -sI https://work.linxuhan.com/NCM-Studio/?a=1 | grep -iE '^HTTP|^location'
-# 期望 301，location: https://www.linxuhan.com/NCM-Studio/?a=1
-
-curl -sI https://work.linxuhan.com/ | head -1
-```
-
-行为：保留路径和查询参数，301 到 `https://www.linxuhan.com`。
-
-> 也可以不用 Worker，改用 Cloudflare Redirect Rule（区域 `linxuhan.com`）：
-> 匹配 `http.host eq "work.linxuhan.com"`，动态目标
-> `concat("https://www.linxuhan.com", http.request.uri.path)`，状态 301，勾选保留查询串，
-> 并为 `work` 建一条代理 DNS 占位记录。`work-redirect.js` 只是把这件事写成了代码。
-
-## 四、验证下载域名
+## 三、验证下载域名
 
 ```bash
 # 新域名：正常返回 200
@@ -137,7 +111,7 @@ curl -L -r 0-1023 -o /tmp/part.bin \
 ls -l /tmp/part.bin   # 应该是 1024 字节
 ```
 
-## 五、缓存的几条规则
+## 四、缓存的几条规则
 
 - 下载文件按 **tag** 区分，同一个 tag 的文件不会变，所以缓存一年是安全的。
 - 缓存键不含查询参数；页面链接不需要加 `?v=`。
@@ -146,7 +120,7 @@ ls -l /tmp/part.bin   # 应该是 1024 字节
 - 发布新版本后，页面里的 tag 会变成新版本，新文件自动走新的缓存键。旧缓存到期后自动清理，不需要手动操作。
 - 如果确实需要立刻清掉某个文件：Cloudflare 控制台 → **Caching** → **Cache Purge** → 按完整 URL 清除。
 
-## 六、更新页面里的版本
+## 五、更新页面里的版本
 
 发新版后需要改两处：
 
@@ -161,7 +135,7 @@ ls -l /tmp/part.bin   # 应该是 1024 字节
    NCM-Studio 的截图放在 `readmes/assets/NCM-Studio/docs/screenshots/`，
    README 若有新截图，记得一并复制过来。
 
-## 七、常见问题
+## 六、常见问题
 
 | 现象 | 原因与处理 |
 | --- | --- |
@@ -173,7 +147,7 @@ ls -l /tmp/part.bin   # 应该是 1024 字节
 | 浏览器下载的是网页而不是文件 | 检查 URL 是否指向了 GitHub 的 release 页面而不是具体资产文件名 |
 | 旧 `dl.linxuhan.top` 301 后 404 | `dl.linxuhan.com` 还没绑定到 Worker，先完成第二节再部署新 Worker 代码 |
 
-## 八、可选：用 Wrangler 部署
+## 七、可选：用 Wrangler 部署
 
 不想在网页编辑器里粘贴，也可以用命令行：
 
@@ -181,7 +155,6 @@ ls -l /tmp/part.bin   # 应该是 1024 字节
 npm install -g wrangler
 wrangler login
 wrangler deploy cloudflare-worker/worker.js --name linxuhan-dl
-wrangler deploy cloudflare-worker/work-redirect.js --name linxuhan-work
 ```
 
 自定义域名仍然在控制台的 **Settings → Domains & Routes** 里添加。
