@@ -1,4 +1,4 @@
-<!-- 项目 README 中文快照，供 linxuhan.top 项目子页渲染；原文件见 https://github.com/iamlinxuhan/GomokuAI/blob/main/README.zh-CN.md -->
+<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/iamlinxuhan/GomokuAI/blob/main/README.zh-CN.md -->
 # 五子棋 AI
 
 **简体中文** | [English](README.md)
