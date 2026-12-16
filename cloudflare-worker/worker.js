@@ -1,14 +1,19 @@
 /**
  * linxuhan-dl —— GitHub Release 下载加速 Worker
  *
- * 把  https://dl.linxuhan.top/<项目>/<tag>/<文件名>
- * 映射到 https://github.com/<owner>/<repo>/releases/download/<tag>/<文件名>
+ * 新域名：https://dl.linxuhan.com/<项目>/<tag>/<文件名>
+ * 旧域名：https://dl.linxuhan.top/... 会 301 到新域名（保留路径和查询参数）。
+ *
+ * 把请求映射到 https://github.com/<owner>/<repo>/releases/download/<tag>/<文件名>
  *
  * · GET 响应写入 Cloudflare 边缘缓存，同一个文件只回源一次；
  * · 下载文件不可变，缓存一年（immutable）；
  * · Range 请求直接透传，支持断点续传，不写缓存；
  * · 只允许两个项目和合乎规则的文件名，避免变成任意 URL 代理。
  */
+
+const CANONICAL_HOST = 'dl.linxuhan.com';
+const LEGACY_HOST = 'dl.linxuhan.top';
 
 const PROJECTS = {
   'GomokuAI': 'iamlinxuhan/GomokuAI',
@@ -52,6 +57,14 @@ export default {
     }
 
     const url = new URL(request.url);
+
+    /* 旧下载域名统一跳到新域名，路径和查询参数保持不变。 */
+    if (url.hostname === LEGACY_HOST) {
+      url.hostname = CANONICAL_HOST;
+      url.protocol = 'https:';
+      return Response.redirect(url.toString(), 301);
+    }
+
     const parts = url.pathname.split('/').filter(Boolean);
     if (parts.length !== 3) {
       return notFound('用法：/<项目>/<tag>/<文件名>');
