@@ -1,4 +1,4 @@
-<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/iamlinxuhan/NCM-Studio/blob/main/README.md -->
+<!-- 项目 README 中文快照，供 linxuhan.top 项目子页渲染；原文件见 https://github.com/iamlinxuhan/NCM-Studio/blob/main/README.md -->
 
 # NCM Studio
 
@@ -711,7 +711,7 @@ NCMGUI_BUNDLE_NCMCTL=1 NCMGUI_BUNDLE_MPV=1 \
   pyinstaller ncm-studio.spec --noconfirm
 
 # Windows 安装包（可选，需要 Inno Setup 6；上面的便携版必须先打出来）
-iscc /DAppVersion=4.8.2 packaging\ncm-studio.iss
+iscc /DAppVersion=4.8.3 packaging\ncm-studio.iss
 
 # macOS：单文件，不随包 mpv
 NCMGUI_BUNDLE_NCMCTL=1 pyinstaller ncm-studio.spec --noconfirm
