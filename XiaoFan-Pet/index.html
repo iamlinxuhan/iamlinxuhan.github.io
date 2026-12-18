@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>小梵桌宠 — 吝旭涵</title>
-<meta name="description" content="小梵桌宠：从屏幕上方落到任务栏的 Windows 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，透明动画和中文气泡离线运行。">
+<meta name="description" content="小梵桌宠：Windows 与 Android 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，透明动画和中文气泡离线运行。">
 <meta name="theme-color" content="#f4f0e7">
 <meta property="og:type" content="website">
 <meta property="og:title" content="小梵桌宠 — 吝旭涵">
-<meta property="og:description" content="从屏幕上方落到任务栏的 Windows 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，离线运行。">
+<meta property="og:description" content="Windows 与 Android 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，离线运行。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23a8342a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' text-anchor='middle' fill='%23f4f0e7'%3E%E5%90%9D%3C/text%3E%3C/svg%3E">
 
 <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
@@ -48,14 +48,15 @@
         <a href="../#work">作品</a><span class="sep" aria-hidden="true">/</span>
         <span>小梵桌宠</span>
       </p>
-      <p class="kicker">桌面互动宠物 · Electron / Canvas</p>
+      <p class="kicker">桌面互动宠物 · Windows / Android</p>
       <h1>小梵桌宠 <span class="version">v0.2.7</span></h1>
       <p class="project-lede">
-        从屏幕上方落到任务栏的那只小梵。点杯沿碰杯、戳脸颊、摸摸头、指路散步、接住爱心；
+        从屏幕上方落到任务栏的那只小梵，现在也能在 Android 上陪你。点杯沿碰杯、戳脸颊、摸摸头、指路散步、接住爱心；
         透明动画、点击命中与中文气泡都在本地完成，26 种情境、68 句回应。
       </p>
       <ul class="tags">
         <li>Windows</li>
+        <li>Android</li>
         <li>Electron</li>
         <li>透明动画</li>
         <li>GPL-3.0</li>
@@ -66,7 +67,7 @@
         <a class="btn btn-ghost" href="https://github.com/ZXC668293/XiaoFan-Pet" target="_blank" rel="noopener">GitHub 仓库 <span class="arrow" aria-hidden="true">↗</span></a>
       </p>
       <p class="project-credit">
-        原项目与 Windows 正式版由 <a href="https://github.com/ZXC668293" target="_blank" rel="noopener">ZXC668293</a> 创作和维护。
+        原项目与 Windows 正式版由 <a href="https://github.com/ZXC668293" target="_blank" rel="noopener">ZXC668293</a> 创作和维护；Android 版为同一仓库的协作适配。
       </p>
 
       <div class="hero-art hero-art--glass" aria-hidden="true">
@@ -137,7 +138,31 @@
               </a>
             </li>
           </ul>
-          <p class="release-note">完整解压后双击「小梵桌宠.exe」，请把同目录的文件留在一起。程序未签名，下载后可用校验清单核对。当前正式版提供 Windows x64。</p>
+          <p class="release-note">完整解压后双击「小梵桌宠.exe」，请把同目录的文件留在一起。程序未签名，下载后可用校验清单核对。</p>
+        </article>
+
+        <article class="release-card">
+          <div class="release-head">
+            <span class="release-os">Android</span>
+            <span class="release-arch">13+</span>
+          </div>
+          <ul class="release-files">
+            <li>
+              <a class="file-link" href="https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.1.apk">
+                <span class="file-label">安装包 · 0.2.7-android.1 · 约 110 MiB</span>
+                <span class="file-name">XiaoFan-0.2.7-android.1.apk</span>
+                <span class="file-arrow" aria-hidden="true">↓</span>
+              </a>
+            </li>
+            <li>
+              <a class="file-link" href="https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/SHA256SUMS-android.txt">
+                <span class="file-label">校验文件</span>
+                <span class="file-name">SHA256SUMS-android.txt</span>
+                <span class="file-arrow" aria-hidden="true">↓</span>
+              </a>
+            </li>
+          </ul>
+          <p class="release-note">Android 13 及以上。首次启动会询问是否开启无障碍服务；选“否”可使用普通悬浮。安装包与真机验证过的本地构建使用同一签名。</p>
         </article>
 
         <article class="release-card">
@@ -166,7 +191,8 @@
       </div>
 
       <p class="download-note">
-        下载入口来自 GitHub Releases；无法访问时也可使用夸克网盘。历史版本与源码见
+        下载入口来自 GitHub Releases；无法访问时 Windows 版也可使用夸克网盘。Android 版随 v0.2.7 正式版提供，源码位于
+        <a href="https://github.com/ZXC668293/XiaoFan-Pet/tree/android-dev" target="_blank" rel="noopener">android-dev 分支</a>。历史版本与源码见
         <a href="https://github.com/ZXC668293/XiaoFan-Pet/releases" target="_blank" rel="noopener">GitHub Releases</a>；
         视频文件使用项目仓库中的 <code>Preview.mp4</code>。
       </p>

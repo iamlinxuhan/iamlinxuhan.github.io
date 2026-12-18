@@ -1,21 +1,29 @@
-<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/ZXC668293/XiaoFan-Pet/blob/main/README.md -->
+<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/ZXC668293/XiaoFan-Pet/blob/main/README.md；Android 发布信息由站点补充。 -->
 # 小梵桌宠 · 碰个杯吧！
 
 从屏幕上方掉到任务栏的那只小梵，今天想敬你一杯。轻点她手里的小酒杯，等她朝你递过来，再点一下杯沿。看到星光，就碰到啦。
 
-**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[44 秒看完六个新动作](Preview.mp4)**
+**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[Android 13+ 下载](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.1.apk)　·　[44 秒看完六个新动作](Preview.mp4)**
 
 **v0.2.7**　Windows x64 · 主屏工作区 · 免安装 · 离线运行 · 中文气泡，无语音
 
+**0.2.7-android.1**　Android 13+ · 应用内互动 / 无障碍悬浮 / 普通悬浮 · 离线运行
+
 **[程序源码 · GNU GPLv3](LICENSE)　·　[从零构建](docs/development.md)　·　[项目架构](docs/architecture.md)　·　[参与开发](CONTRIBUTING.md)**
 
-这个仓库同时提供 Windows 正式版和完整可构建的桌宠源码。下载游玩请用上面的 Windows 压缩包。开发者直接克隆本仓库即可取得代码、测试、打包工具和运行资源，无须从旧安装包提取文件。
+这个仓库同时提供 Windows 正式版、Android 版和完整可构建的桌宠源码。Windows 下载用上面的压缩包，Android 下载用上面的 APK。开发者直接克隆本仓库即可取得代码、测试、打包工具和运行资源，无须从旧安装包提取文件。
 
 ## 二创请注明出处
 
 欢迎在作品简介、视频片尾或项目 README 中附上项目名称和链接，方便大家找到原项目。这是对创作者的邀请，不额外限制 GPLv3 授予的权利。
 
 > 本作品使用了「小梵桌宠」的内容 · <https://github.com/ZXC668293/XiaoFan-Pet>
+
+## Android 版
+
+Android 13 及以上。首次启动会询问是否开启无障碍服务：选“是”跳转到系统设置，开启“小梵桌宠悬浮服务”；选“否”使用普通悬浮，需要允许“显示在其他应用上层”。两种悬浮都未开启时，可以在应用内使用。
+
+应用没有网络权限，不读取屏幕内容。安装包与真机验证通过的本地构建使用同一签名。Android 源码、构建说明和已知限制见 [android-dev 分支的 Android 工程](https://github.com/ZXC668293/XiaoFan-Pet/blob/android-dev/platforms/android/README.md)。
 
 ## 第一次见面
 
@@ -78,7 +86,7 @@ npm start
 ## 参与开发
 
 - [项目架构](docs/architecture.md)介绍了 Electron 窗口、Canvas 2D 绘制、透明动画和点击判定。
-- [协作规范](CONTRIBUTING.md)列出开发分支和合入流程。[跨平台计划](docs/platforms.md)先做 [Android 应用内原型](platforms/android/README.md)，之后适配 Linux。目前正式版仅提供 Windows x64。
+- [协作规范](CONTRIBUTING.md)列出开发分支和合入流程。[Android 工程](https://github.com/ZXC668293/XiaoFan-Pet/blob/android-dev/platforms/android/README.md)提供 Android 版源码与构建说明；Android 已随 v0.2.7 提供安装包，Linux 尚未适配。
 - [版本记录](CHANGELOG.md)和[发行页](https://github.com/ZXC668293/XiaoFan-Pet/releases)列明版本范围。历史发行标签保持不变，要查阅最新源码请选择 `main`。
 
 ## 许可
