@@ -3,11 +3,11 @@
 
 从屏幕上方掉到任务栏的那只小梵，今天想敬你一杯。轻点她手里的小酒杯，等她朝你递过来，再点一下杯沿。看到星光，就碰到啦。
 
-**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[Android 13+ 下载](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.1.apk)　·　[44 秒看完六个新动作](Preview.mp4)**
+**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[Android 13+ 下载](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.2.apk)　·　[44 秒看完六个新动作](Preview.mp4)**
 
 **v0.2.7**　Windows x64 · 主屏工作区 · 免安装 · 离线运行 · 中文气泡，无语音
 
-**0.2.7-android.1**　Android 13+ · 应用内互动 / 无障碍悬浮 / 普通悬浮 · 离线运行
+**0.2.7-android.2**　Android 13+ · 应用内互动 / 无障碍悬浮 / 普通悬浮 · 离线运行
 
 **[程序源码 · GNU GPLv3](LICENSE)　·　[从零构建](docs/development.md)　·　[项目架构](docs/architecture.md)　·　[参与开发](CONTRIBUTING.md)**
 
@@ -22,6 +22,8 @@
 ## Android 版
 
 Android 13 及以上。首次启动会询问是否开启无障碍服务：选“是”跳转到系统设置，开启“小梵桌宠悬浮服务”；选“否”使用普通悬浮，需要允许“显示在其他应用上层”。两种悬浮都未开启时，可以在应用内使用。
+
+“设置 → 当前模式”里可以直接在“无障碍悬浮”和“普通悬浮”之间切换。从最近任务划掉应用会触发系统强制停止并清除无障碍授权；0.2.7-android.2 起会自动回退到普通悬浮，不需要重新开启无障碍。普通悬浮下角色会略透明。
 
 应用没有网络权限，不读取屏幕内容。安装包与真机验证通过的本地构建使用同一签名。Android 源码、构建说明和已知限制见 [android-dev 分支的 Android 工程](https://github.com/ZXC668293/XiaoFan-Pet/blob/android-dev/platforms/android/README.md)。
 
