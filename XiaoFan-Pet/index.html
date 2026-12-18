@@ -1,0 +1,221 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>小梵桌宠 — 吝旭涵</title>
+<meta name="description" content="小梵桌宠：从屏幕上方落到任务栏的 Windows 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，透明动画和中文气泡离线运行。">
+<meta name="theme-color" content="#f4f0e7">
+<meta property="og:type" content="website">
+<meta property="og:title" content="小梵桌宠 — 吝旭涵">
+<meta property="og:description" content="从屏幕上方落到任务栏的 Windows 互动桌宠。碰杯、戳脸颊、摸头、指路、散步与爱心邀请，离线运行。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23a8342a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' text-anchor='middle' fill='%23f4f0e7'%3E%E5%90%9D%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="dns-prefetch" href="https://fastly.jsdelivr.net">
+<link rel="stylesheet" id="wenkai-font"
+      href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css"
+      onerror="this.onerror=null;this.href='https://fastly.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.css'">
+<link rel="stylesheet" href="../styles.css?v=20261122-1">
+<link rel="stylesheet" href="../project.css?v=20261219-1">
+<script src="../script.js?v=20261116-2"></script>
+</head>
+
+<body class="project-page">
+<a class="skip" href="#main">跳到正文</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="top" id="topbar">
+  <a class="brand" href="../">吝旭涵<span class="brand-latin">/ LIN XUHAN</span></a>
+  <nav class="topnav" aria-label="主导航">
+    <a href="../">首页</a>
+    <a href="../#work">作品</a>
+    <a href="#demo">演示</a>
+    <a href="#downloads">下载</a>
+  </nav>
+  <button class="theme" id="theme" type="button" aria-label="切换到暗色主题">
+    <span class="theme-dot" aria-hidden="true"></span>
+    <span class="theme-text">暗色</span>
+  </button>
+</header>
+
+<main id="main">
+
+  <header class="project-hero">
+    <div class="wrap">
+      <p class="crumb">
+        <a href="../">首页</a><span class="sep" aria-hidden="true">/</span>
+        <a href="../#work">作品</a><span class="sep" aria-hidden="true">/</span>
+        <span>小梵桌宠</span>
+      </p>
+      <p class="kicker">桌面互动宠物 · Electron / Canvas</p>
+      <h1>小梵桌宠 <span class="version">v0.2.7</span></h1>
+      <p class="project-lede">
+        从屏幕上方落到任务栏的那只小梵。点杯沿碰杯、戳脸颊、摸摸头、指路散步、接住爱心；
+        透明动画、点击命中与中文气泡都在本地完成，26 种情境、68 句回应。
+      </p>
+      <ul class="tags">
+        <li>Windows</li>
+        <li>Electron</li>
+        <li>透明动画</li>
+        <li>GPL-3.0</li>
+      </ul>
+      <p class="project-actions">
+        <a class="btn" href="#downloads">下载 <span class="arrow" aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="#demo">观看演示 <span class="arrow" aria-hidden="true">↓</span></a>
+        <a class="btn btn-ghost" href="https://github.com/ZXC668293/XiaoFan-Pet" target="_blank" rel="noopener">GitHub 仓库 <span class="arrow" aria-hidden="true">↗</span></a>
+      </p>
+      <p class="project-credit">
+        原项目与 Windows 正式版由 <a href="https://github.com/ZXC668293" target="_blank" rel="noopener">ZXC668293</a> 创作和维护。
+      </p>
+
+      <div class="hero-art hero-art--glass" aria-hidden="true">
+        <svg viewBox="0 0 320 360" role="presentation" focusable="false">
+          <circle class="halo" cx="160" cy="164" r="136"/>
+          <path class="spark" d="M53 76l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+          <path class="spark spark--small" d="M268 64l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+          <path class="spark spark--small" d="M61 258l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/>
+          <path class="glass-liquid" d="M105 118 C113 149 133 171 160 182 C187 171 207 149 215 118 C191 130 129 130 105 118 Z"/>
+          <path class="glass-line" d="M96 70 C96 131 121 174 160 186 C199 174 224 131 224 70"/>
+          <path class="glass-rim" d="M96 70 C119 85 201 85 224 70"/>
+          <path class="glass-stem" d="M160 186 V284"/>
+          <path class="glass-base" d="M110 288 C134 298 186 298 210 288"/>
+          <path class="heart" d="M253 120 C252 107 236 103 230 114 C224 103 208 107 207 120 C206 138 230 153 230 153 C230 153 254 138 253 120 Z"/>
+          <path class="heart heart--small" d="M78 175 C77 168 68 165 65 171 C62 165 53 168 52 175 C51 184 65 193 65 193 C65 193 79 184 78 175 Z"/>
+        </svg>
+      </div>
+    </div>
+  </header>
+
+  <section class="project-section" id="demo" aria-labelledby="demo-title">
+    <div class="wrap">
+      <div class="p-head">
+        <span class="p-num">01</span>
+        <h2 id="demo-title">演示</h2>
+        <span class="p-en">Preview</span>
+        <span class="p-en aside">44 秒 · 六个新动作</span>
+      </div>
+
+      <figure class="project-video">
+        <video controls preload="metadata" playsinline width="1280" height="720" aria-label="小梵桌宠 44 秒动作演示" poster="../videos/xiaofan-pet-poster.jpg?v=1">
+          <source src="../videos/xiaofan-pet-promo.mp4?v=1" type="video/mp4">
+          你的浏览器不支持 HTML5 视频。
+        </video>
+        <figcaption>小梵桌宠 · 碰个杯吧（44 秒无声演示）</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="project-section" id="downloads" aria-labelledby="downloads-title">
+    <div class="wrap">
+      <div class="p-head">
+        <span class="p-num">02</span>
+        <h2 id="downloads-title">下载</h2>
+        <span class="p-en">Releases</span>
+        <span class="p-en aside">最新版本 · v0.2.7</span>
+      </div>
+
+      <div class="release-grid">
+        <article class="release-card">
+          <div class="release-head">
+            <span class="release-os">Windows</span>
+            <span class="release-arch">x86_64</span>
+          </div>
+          <ul class="release-files">
+            <li>
+              <a class="file-link" href="https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip">
+                <span class="file-label">免安装压缩包 · 约 262 MiB</span>
+                <span class="file-name">XiaoFan-0.2.7-Win64.zip</span>
+                <span class="file-arrow" aria-hidden="true">↓</span>
+              </a>
+            </li>
+            <li>
+              <a class="file-link" href="https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/SHA256SUMS.txt">
+                <span class="file-label">校验文件</span>
+                <span class="file-name">SHA256SUMS.txt</span>
+                <span class="file-arrow" aria-hidden="true">↓</span>
+              </a>
+            </li>
+          </ul>
+          <p class="release-note">完整解压后双击「小梵桌宠.exe」，请把同目录的文件留在一起。程序未签名，下载后可用校验清单核对。当前正式版提供 Windows x64。</p>
+        </article>
+
+        <article class="release-card">
+          <div class="release-head">
+            <span class="release-os">项目源码</span>
+            <span class="release-arch">GPL-3.0-only</span>
+          </div>
+          <ul class="release-files">
+            <li>
+              <a class="file-link" href="https://github.com/ZXC668293/XiaoFan-Pet" target="_blank" rel="noopener">
+                <span class="file-label">GitHub 仓库</span>
+                <span class="file-name">ZXC668293/XiaoFan-Pet</span>
+                <span class="file-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+            <li>
+              <a class="file-link" href="https://pan.quark.cn/s/66fb6f051b28" target="_blank" rel="noopener">
+                <span class="file-label">备用下载</span>
+                <span class="file-name">夸克网盘（永久链接）</span>
+                <span class="file-arrow" aria-hidden="true">↗</span>
+              </a>
+            </li>
+          </ul>
+          <p class="release-note">程序采用 GPL-3.0-only，可从仓库取得完整源码与构建说明；角色和第三方素材的权利及二创要求见项目版权说明。</p>
+        </article>
+      </div>
+
+      <p class="download-note">
+        下载入口来自 GitHub Releases；无法访问时也可使用夸克网盘。历史版本与源码见
+        <a href="https://github.com/ZXC668293/XiaoFan-Pet/releases" target="_blank" rel="noopener">GitHub Releases</a>；
+        视频文件使用项目仓库中的 <code>Preview.mp4</code>。
+      </p>
+    </div>
+  </section>
+
+  <section class="project-section" id="readme" aria-labelledby="readme-title">
+    <div class="wrap">
+      <div class="p-head">
+        <span class="p-num">03</span>
+        <h2 id="readme-title">README</h2>
+        <span class="p-en">Readme</span>
+        <a class="github-link aside" href="https://github.com/ZXC668293/XiaoFan-Pet" target="_blank" rel="noopener">
+          前往项目 GitHub 界面 <span class="arrow" aria-hidden="true">↗</span>
+        </a>
+      </div>
+
+      <article class="markdown-body" id="readme-body"
+               data-repo="ZXC668293/XiaoFan-Pet"
+               data-branch="main"
+               data-readme="../readmes/XiaoFan-Pet.md"
+               data-readme-remote="README.md"
+               data-asset-base="../readmes/assets/XiaoFan-Pet/"
+               aria-busy="true">
+        <p class="md-loading">正在加载 README…</p>
+      </article>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-name">吝旭涵</p>
+        <p class="footer-handle">DARKMARK_HACKER</p>
+      </div>
+      <p class="colophon">手写 HTML / CSS / 一点 JavaScript<br>字体 <a href="https://github.com/lxgw/LxgwWenKai" target="_blank" rel="noopener">霞鹜文楷</a>（SIL OFL）· 无框架 · 无统计脚本</p>
+    </div>
+    <div class="copy">
+      <span>© <span id="year">2026</span> 吝旭涵</span>
+      <span>Keep it simple, stupid.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="../vendor/marked.min.js?v=20261109-1"></script>
+<script src="../project.js?v=20261109-1"></script>
+
+</body>
+</html>

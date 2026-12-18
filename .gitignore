@@ -10,6 +10,9 @@
 /NCM-Studio/*
 !/NCM-Studio/index.html
 !/NCM-Studio/version.json
+/XiaoFan-Pet/*
+!/XiaoFan-Pet/index.html
+!/XiaoFan-Pet/version.json
 
 # 编辑器与本地配置
 /.vscode/
