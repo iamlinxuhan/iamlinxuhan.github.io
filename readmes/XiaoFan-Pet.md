@@ -1,9 +1,9 @@
-<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/ZXC668293/XiaoFan-Pet/blob/main/README.md；Android 发布信息由站点补充。 -->
+<!-- 项目 README 中文快照，供 linxuhan.com 项目子页渲染；原文件见 https://github.com/ZXC668293/XiaoFan-Pet/blob/main/README.md；Android 发布信息与 22 秒演示视频由站点补充。 -->
 # 小梵桌宠 · 碰个杯吧！
 
 从屏幕上方掉到任务栏的那只小梵，今天想敬你一杯。轻点她手里的小酒杯，等她朝你递过来，再点一下杯沿。看到星光，就碰到啦。
 
-**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[Android 13+ 下载](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.2.apk)　·　[44 秒看完六个新动作](Preview.mp4)**
+**[夸克网盘下载（永久链接）](https://pan.quark.cn/s/66fb6f051b28)　·　[GitHub 下载 Windows 版](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-Win64.zip)　·　[Android 13+ 下载](https://github.com/ZXC668293/XiaoFan-Pet/releases/download/v0.2.7/XiaoFan-0.2.7-android.2.apk)　·　[22 秒观看演示](https://www.linxuhan.com/videos/xiaofan-pet-promo.mp4?v=2)**
 
 **v0.2.7**　Windows x64 · 主屏工作区 · 免安装 · 离线运行 · 中文气泡，无语音
 
