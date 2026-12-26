@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>吝旭涵 — DarkMark_Hacker</title>
-<meta name="description" content="吝旭涵（DarkMark_Hacker）的个人主页：高一学生，Debian 用户，开源爱好者。作品 NCM-Studio 与 GomokuAI。">
+<meta name="description" content="吝旭涵（DarkMark_Hacker）的个人主页：高一学生，Debian 用户，开源爱好者。作品 NCM-Studio、GomokuAI 与 GomokuAI_ResNet18。">
 <meta name="theme-color" content="#f4f0e7">
 <meta property="og:type" content="website">
 <meta property="og:title" content="吝旭涵 — DarkMark_Hacker">
-<meta property="og:description" content="高一学生，Debian 用户，开源爱好者。作品 NCM-Studio 与 GomokuAI。">
+<meta property="og:description" content="高一学生，Debian 用户，开源爱好者。作品 NCM-Studio、GomokuAI 与 GomokuAI_ResNet18。">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='9' fill='%23a8342a'/%3E%3Ctext x='32' y='45' font-size='38' font-family='serif' text-anchor='middle' fill='%23f4f0e7'%3E%E5%90%9D%3C/text%3E%3C/svg%3E">
 
 <!-- 霞鹜文楷：SIL OFL 1.1 开源中文楷体，按字符分片加载。
@@ -119,12 +119,12 @@
           <div class="prose">
             <p>我是吝旭涵，网名 <em>DarkMark_Hacker</em>，一名高一在读学生。日常在 Debian GNU/Linux 上写代码、装软件、改配置。</p>
             <p>对底层的兴趣大过对框架的兴趣：喜欢弄清楚一个窗口背后发生了什么，一步棋为什么这样走。多数项目都始于一句「这东西应该更好用」，或者一句「它到底是怎么跑起来的」。</p>
-            <p>所以我的作品大多长这样：自己每天要用，就顺手写得认真一点。目前主要在打磨两个项目——一个让 Linux 上听歌更顺手，一个让五子棋 AI 再强一点；此外也写了一些顺手的工具、实验和桌宠。</p>
+            <p>所以我的作品大多长这样：自己每天要用，就顺手写得认真一点。目前主要在打磨三个项目——一个让 Linux 上听歌更顺手，两个从不同方向把五子棋 AI 再推进一步；此外也写了一些顺手的工具、实验和桌宠。</p>
           </div>
           <dl class="facts">
             <div class="fact"><dt>身份</dt><dd>高一在读</dd></div>
             <div class="fact"><dt>系统</dt><dd>Debian GNU/Linux</dd></div>
-            <div class="fact"><dt>主营</dt><dd>NCM-Studio · GomokuAI</dd></div>
+            <div class="fact"><dt>主营</dt><dd>NCM-Studio · GomokuAI · GomokuAI_ResNet18</dd></div>
             <div class="fact"><dt>状态</dt><dd>保持好奇</dd></div>
           </dl>
 
@@ -246,14 +246,16 @@
             <article class="project">
               <span class="project-index">03</span>
               <div>
-                <p class="kicker">博弈 AI · Python / PyTorch</p>
+                <p class="kicker">博弈 AI · Python / PyTorch / C++17</p>
                 <h3><a href="https://github.com/iamlinxuhan/GomokuAI_ResNet18" target="_blank" rel="noopener">GomokuAI_ResNet18<span class="arrow" aria-hidden="true">↗</span></a></h3>
-                <p class="desc">AlphaZero 风格的神经网络五子棋。ResNet18 策略价值网络配合 MCTS，在 15×15 棋盘上自我对弈训练；支持 GPU 加速、优先经验回放与硬件自适应配置。</p>
+                <p class="desc">AlphaZero 风格的神经网络五子棋。ResNet 策略价值网络配合批量 MCTS 在 15×15 棋盘上自我对弈，并以 GomokuAI 的 C++17 搜索核心作为传统 AI 陪练；按 40% 目标胜率动态增减搜索层数，内置优先经验回放、混合精度、硬件自适应配置与 PyQt6 深色界面。</p>
                 <ul class="tags">
                   <li>Python</li>
                   <li>PyTorch</li>
-                  <li>ResNet18</li>
+                  <li>C++17</li>
+                  <li>ResNet</li>
                   <li>MCTS</li>
+                  <li>PyQt6</li>
                 </ul>
                 <figure class="project-video">
                   <video controls preload="metadata" playsinline width="1280" height="720" aria-label="GomokuAI_ResNet18 项目演示视频" poster="videos/gomoku-resnet18-poster.jpg?v=1">
